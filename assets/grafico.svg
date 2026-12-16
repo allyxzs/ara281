@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="266" viewBox="0 0 720 266" font-family="sans-serif">
+<rect width="720" height="266" rx="18" fill="#171233"/>
+<text x="28" y="40" fill="#f4f2ff" font-size="20" font-weight="700">Dúvidas por tema — Alunos Conectados</text>
+<text x="28" y="62" fill="#a5a0d8" font-size="13">mural fictício de 2026-12-16 · ARA 281</text>
+<text x="28" y="100" fill="#e6e3ff" font-size="14">Matemática</text>
+<rect x="170" y="84" width="430" height="22" rx="11" fill="#b6f09c"/>
+<text x="612" y="100" fill="#f4f2ff" font-size="14" font-weight="700">4</text>
+<text x="28" y="144" fill="#e6e3ff" font-size="14">Ciências</text>
+<rect x="170" y="128" width="215" height="22" rx="11" fill="#818cf8"/>
+<text x="397" y="144" fill="#f4f2ff" font-size="14" font-weight="700">2</text>
+<text x="28" y="188" fill="#e6e3ff" font-size="14">História</text>
+<rect x="170" y="172" width="107" height="22" rx="11" fill="#818cf8"/>
+<text x="289" y="188" fill="#f4f2ff" font-size="14" font-weight="700">1</text>
+<text x="28" y="232" fill="#e6e3ff" font-size="14">Português</text>
+<rect x="170" y="216" width="107" height="22" rx="11" fill="#818cf8"/>
+<text x="289" y="232" fill="#f4f2ff" font-size="14" font-weight="700">1</text>
+</svg>
